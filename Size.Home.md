@@ -2,12 +2,9 @@
 # Size
 
 **From [Merriam-Webster](https://www.merriam-webster.com/)**:
-<div style="margin-left:30px;line-height:50%">
-<b><a href="https://www.merriam-webster.com/dictionary/size">size</a></b> \s&imacr;z\  [noun (1)](https://www.merriam-webster.com/dictionary/noun)
-<p>
-**1 a** : physical magnitude, extent, or bulk : relative or proportionate dimensions.
-</p>
-</div>
+
+[size](https://www.merriam-webster.com/dictionary/size)
+**1a** : physical magnitude, extent, or bulk : relative or proportionate dimensions.
 
 Much like [ACES](https://acescentral.com/) describes the relationship between rendered RGB values and the real world (or at least our perception of it), **Size** relates shaded variations to the 3d virtual world in which they exist.
 
