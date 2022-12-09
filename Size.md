@@ -90,7 +90,7 @@ Also, since we ignore translation and rotation, and if we assume there is no she
 ## Physical Size
 
 While Size is used in the
-[LaSh](https://github.com/LaikaStudios/LaSh/wiki/LaSh)
+[LaSh](https://github.com/LaikaStudios/LaSh/wiki/Home)
 system to manage relative changes in scale and to contain a measure of a displacement's bulk for Displacement Accumulation, with some additional infrastructure Size can be used to represent absolute physical units. When this is done, shaded patterns correspond directly to the physical counterparts they are meant to reproduce.
 This is how Size is implemented in Laika's production shading system.
 
