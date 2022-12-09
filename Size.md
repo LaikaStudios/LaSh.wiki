@@ -16,6 +16,17 @@ displacement is simply expressed perpendicularly to the surface rather than with
 Recognizing that shaded variations exist within a volume allows us to use a single Size parameter to specify both the variation's wavelength and its displacement magnitude simultaneously.
 Using this type of Size control makes pattern adjustments siginificantly easier, quicker, less error prone, and more intuitive, while giving up no flexibility or control whatsoever.
 
+## Table of Contents
+
+1. [Usage](#usage)
+    1. [Space Size](#space-size)
+    1. [Pattern Size](#pattern-size)
+    1. [Displacement Size](#displacement-size)
+1. [Implementation](#implementation)
+    1. [3d Computation](#3d-computation)
+    1. [2d Computation](#2d-computation)
+1. [Physical Size](#physical-size)
+
 ## Usage
 
 Size is used both as the name of a control parameter and as an attribute of a Space, Pattern, or Displacement result.
@@ -55,6 +66,8 @@ As such, shading nodes that produce displacement all have a Magnitude parameter 
 In this way, a large Size surface variation can produce small magnitude displacements, or a small Size variation can produce large spiky displacements, while both aspects of the shaded pattern are still controlled using a single Size parameter.
 
 [Bumped shading normals](https://www.microsoft.com/en-us/research/wp-content/uploads/1978/01/p286-blinn.pdf), as well as [Surface Gradients](https://jcgt.org/published/0009/03/04/paper.pdf), are simply byproducts of displacement, so this same Magnitude adjustment applies equally to those shaded variation types.
+
+[Top](#Top)
 
 ## Implementation
 
