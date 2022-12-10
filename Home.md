@@ -3,7 +3,7 @@
 
 ![LashLayers](https://github.com/LaikaStudios/LaSh/wiki/images/LashLayers.jpg)
 
-**LaSh** is an open source bxdf and displacement shader layering/combining system for use with RenderMan. Similar to the [Laika Production Shading Library for RenderMan 20](https://github.com/LaikaStudios/shading-library/wiki/prman_20.Home), LaSh also incorporates displacement into its definition of a Material so that it can represent a true physical substance - unlike the [MaterialX](https://materialx.org/) and [Lama](https://rmanwiki.pixar.com/display/REN24/MaterialX+Lama) systems, which do not consider a material's physical characteristics, but are instead limited to its optical properties only.
+**LaSh** is a bxdf and displacement shader layering/combining system for use with RenderMan. Similar to the [Laika Production Shading Library for RenderMan 20](https://github.com/LaikaStudios/shading-library/wiki/prman_20.Home), LaSh also incorporates displacement into its definition of a Material so that it can represent a true physical substance - unlike the [MaterialX](https://materialx.org/) and [Lama](https://rmanwiki.pixar.com/display/REN24/MaterialX+Lama) systems, which do not consider a material's physical characteristics, but are instead limited to its optical properties only.
 
 ## Table of Contents
 
