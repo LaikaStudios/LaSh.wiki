@@ -23,6 +23,24 @@
     1. [LashLayers](#lashlayers)
     1. [LashSelect](#lashselect)
 
+## Table of Contents
+
+1. [The LaSh Material (LaM)](#the-lash-material-lam)
+1. [Examples](#examples)
+    1. [Thickness and Accumulation](#thickness-and-accumulation)
+    1. [Basic Layering](#basic-layering)
+    1. [Enable Parameters](#enable-parameters)
+    1. [Mixing](#mixing)
+    1. [Rusting Painted Metal](#rusting-painted-metal)
+1. [The LaSh Bxdf (LaB)](#the-lash-bxdf-lab)
+1. [The LaSh Displacement (LaD)](#the-lash-displacement-lad)
+1. [Katana Macros](#katana-macros)
+    1. [LashMaterial](#lashmaterial)
+    1. [LashMix](#lashmix)
+    1. [LashLayer](#lashlayer)
+    1. [LashLayers](#lashlayers)
+    1. [LashSelect](#lashselect)
+
 <a name="TheLaShMaterial"></a>
 ## The LaSh Material (LaM)
 

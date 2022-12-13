@@ -54,7 +54,7 @@ Whatever its origin, the **Size** of a Space is the measure of its transformed v
 ### Pattern Size
 
 **Pattern Size** relates the volume of a shaded pattern's variations to the rendered scene.
-To get from Space Size to Pattern Size, the connected Space Size attribute (or the Size of the Space it uses implicitly in the absence of a connection), is scaled according to the size of the variations the Pattern produces. 
+To get from Space Size to Pattern Size, the connected Space Size attribute (or the Size of the Space the pattern uses implicitly in the absence of a connection), is scaled according to the size of the variations the Pattern produces. 
 This scaling is controlled primarily with the Pattern shader's Size parameter.
 
 In cases where the Space Size and the Pattern Size are significantly different, as they typically are when using texture-based patterns, an additional Size Multiplier parameter is provided to ensure the proper scaling is easily obtained so the output pattern variations become relative to the rendered scene.
