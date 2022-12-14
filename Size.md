@@ -75,7 +75,7 @@ Size is the measure of a variation's extent.
 As explained earlier, that extent exists within a volume of space.
 As such, Size is defined as the [geometric mean](https://en.wikipedia.org/wiki/Geometric_mean) of that extent's volumetric dimensions.
 This reduces the dimensionality of Size from three to one, so only a single float value is needed to contain it.
-This also gives computations involving Size a much more predictable and intuitive behavior, since this definition of Size is immune from any anisotropic scaling or Cartesian transformation that may exist between the two spaces.
+This also gives computations involving Size a much more predictable and intuitive behavior, since this definition of Size is immune from any anisotropic scaling or other transformations that may exist between the two spaces.
 
 Also, since displacement is specified as a separate Magnitude scalar applied to Size, it creates its own relativistic Size value.
 In this way, Size and displacement Magnitude effectively represent two individual measurements of variation extent, bxdf and displacement, while Size still controls and represents the overall shaded patterning scale.
