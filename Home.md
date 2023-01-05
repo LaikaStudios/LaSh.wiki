@@ -3,7 +3,21 @@
 
 ![LashLayers](https://github.com/LaikaStudios/LaSh/wiki/images/LashLayers.jpg)
 
-**LaSh** is a bxdf and displacement shader layering/combining system for use with RenderMan. Similar to the [Laika Production Shading Library for RenderMan 20](https://github.com/LaikaStudios/shading-library/wiki/prman_20.Home), LaSh also incorporates displacement into its definition of a Material so that it can represent a true physical substance - unlike the [MaterialX](https://materialx.org/) and [Lama](https://rmanwiki.pixar.com/display/REN24/MaterialX+Lama) systems, which do not consider a material's physical characteristics, but are instead limited to its optical properties only.
+**LaSh** is a bxdf+displacement layering system for use with RenderMan.
+It is derived from the [Laika Production Shading Library for RenderMan 20](https://github.com/LaikaStudios/shading-library/wiki/prman_20.Home), but has been reimplemented using the latest [RenderMan](https://renderman.pixar.com/product) and [Katana](https://www.foundry.com/products/katana) [Bridge Tool](https://renderman.pixar.com/bridge-tools) capabilities.
+Like its predecessor, LaSh implements two key concepts.
+
+First, it combines a material's bxdf response(s) and its displacement into an encapsulated Material definition.
+In this way, a LaSh Material contains all the information about a material's optical and physical properties in a single atomic object,
+representing a true physical substance.
+This is similar to a [MaterialX](https://materialx.org/) Material Node that contains both a surface shader and a displacement shader.
+
+
+Second, it provides a physically plausible displacement layering capability.
+This displacement layering implementation uses the artistically intuitive notions of Thickness and Accumulation, along with the layered Materials' displacements and bxdfs, to produce a new physically plausible Material result representing their layered combination.
+This allows the LaSh system to easily layer Materials in a flexible yet physically meaningful way based on their combined bxdf and displacement properties.
+
+The strength of the LaSh system is derived from these two concepts, resulting in its capacity to pre-define a library of self-contained bxdf+displacement Materials that can later be combined or layered in any desired configuration.
 
 ## Table of Contents
 
