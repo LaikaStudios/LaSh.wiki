@@ -10,8 +10,6 @@ Like its predecessor, LaSh implements two key concepts.
 First, it combines a material's bxdf response(s) and its displacement into an encapsulated Material definition.
 In this way, a LaSh Material contains all the information about a material's optical and physical properties in a single atomic object,
 representing a true physical substance.
-This is similar to a [MaterialX](https://materialx.org/) Material Node that contains both a surface shader and a displacement shader.
-
 
 Second, it provides a physically plausible displacement layering capability.
 This displacement layering implementation uses the artistically intuitive notions of Thickness and Accumulation, along with the layered Materials' displacements and bxdfs, to produce a new physically plausible Material result representing their layered combination.
@@ -46,6 +44,8 @@ Size is also of particular significance to the implementation of a
 ## The LaSh Material (LaM)
 
 A LaSh Material (**LaM**) is composed of two parts: its LaSh Bxdf (**LaB**) and its LaSh Displacement (**LaD**).
+This is similar to a [MaterialX](https://materialx.org/) Material Node that contains both a surface shader and a displacement shader.
+
 
 A **LaB** is composed of a [Lama Bxdf](https://rmanwiki.pixar.com/display/REN24/MaterialX+Lama) - which can itself be composed of any number of Lama Bxdfs combined in whatever way you want - plus its Mask. The Mask defines where the LaB is present and where it isn't (or any intermediate value as well). The LaB Mask typically has a relatively sharp transition to 0 at the edge of where the Material ends (assuming it's not present everywhere, in which case the Mask is a constant value of 1 ).
 
