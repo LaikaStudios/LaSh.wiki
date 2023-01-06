@@ -17,7 +17,12 @@ Second, it provides a physically plausible displacement layering capability.
 This displacement layering implementation uses the artistically intuitive notions of Thickness and Accumulation, along with the layered Materials' displacements and bxdfs, to produce a new physically plausible Material result representing their layered combination.
 This allows the LaSh system to easily layer Materials in a flexible yet physically meaningful way based on their combined bxdf and displacement properties.
 
-The strength of the LaSh system is derived from these two concepts, resulting in its capacity to pre-define a library of self-contained bxdf+displacement Materials that can later be combined or layered in any desired configuration.
+The strength of the LaSh system is derived from these two capabilities, resulting in its ability to pre-define a library of self-contained bxdf+displacement Materials that can later be combined or layered in any desired configuration.
+
+In addition, LaSh introduces the concept of a pattern's [Size](https://github.com/LaikaStudios/LaSh/wiki/Size),
+which is used both as a measure of the pattern variation's extent within the scene, and as the name of a universal control parameter.
+Size is of particular significance to the implementation of a
+[LaSh Displacement](#the-lash-displacement-lad).
 
 ## Table of Contents
 
