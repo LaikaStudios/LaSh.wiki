@@ -21,7 +21,7 @@ The strength of the LaSh system is derived from these two capabilities, resultin
 
 In addition, LaSh introduces the concept of a pattern's [Size](https://github.com/LaikaStudios/LaSh/wiki/Size),
 which is used both as a measure of the pattern variation's extent within the scene, and as the name of a universal control parameter.
-Size is of particular significance to the implementation of a
+Size is also of particular significance to the implementation of a
 [LaSh Displacement](#the-lash-displacement-lad).
 
 ## Table of Contents
