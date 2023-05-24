@@ -1,9 +1,7 @@
 <a name="Top"></a>
 # Layered Shading (LaSh)
 
-![LashLayers](https://github.com/LaikaStudios/LaSh/wiki/images/LashLayers1280x640.jpg)
-
-**Note:** this wiki's content is outdated and is being revised based on the latest reference implementation, both of which will be made available soon.
+**Note:** this wiki's content is outdated and has been replaced by the latest reference implementation documentation, which is the [`doc`](https://github.com/LaikaStudios/LaSh/tree/main/doc# ## ### ) directory of the main code repository.
 
 **LaSh** is a bxdf+displacement layering system for use with RenderMan.
 It is derived from the [Laika Production Shading Library for RenderMan 20](https://github.com/LaikaStudios/shading-library/wiki/prman_20.Home), but has been reimplemented using the latest [RenderMan](https://renderman.pixar.com/product) and [Katana](https://www.foundry.com/products/katana) [Bridge Tool](https://renderman.pixar.com/bridge-tools) capabilities.
